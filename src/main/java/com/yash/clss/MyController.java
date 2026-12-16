@@ -12,4 +12,12 @@ public class MyController {
 		return new String("hello from get HEllo mapping");
 	}
 	
+	@GetMapping("/sec")
+	public String getMethodName1() {
+		return new String("sec");
+	}
+	
+	
+	
+	
 }
